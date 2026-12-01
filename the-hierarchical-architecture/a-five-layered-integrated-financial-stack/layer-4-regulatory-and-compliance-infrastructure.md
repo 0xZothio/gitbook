@@ -8,7 +8,7 @@ Zoth’s payment orchestration infrastructure is designed to navigate complex re
 
 The ecosystem is supported by regulated fund structures that enable the creation and management of institution-grade financial products such as zVaults within compliant legal frameworks, bridging on-chain financial innovation with traditional asset management standards.
 
-Zoth’s licensing strategy spans key financial jurisdictions, including Money Transmitter Licenses across all 50 U.S. states, the New York BitLicense, the NYDFS Trust Company Charter, and FinCEN MSB Registration, alongside regulatory presence across QFC, the Cayman Islands, ADGM, and VARA.
+Licences held by Zoth entities: Zoth Payments Limited, FINTRAC MSB (C10001622). Ergo Sum SPC is registered as a regulated mutual fund (2083686) with the Cayman Islands Monetary Authority (CIMA) and Ergo Sum Management Ltd. is regulated by the BVI Financial Services Commission as an Approved Investment Manager(IBR/AIM/24/1053).
 
 This multi-jurisdictional regulatory footprint allows Zoth to operate globally while remaining locally compliant, a foundational requirement for serving institutions, enterprises, and autonomous systems across the Global South and the emerging Agentic Economy.
 

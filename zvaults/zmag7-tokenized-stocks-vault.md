@@ -8,7 +8,7 @@ _Zoth Magnificent Seven | Built on Coinbase Tokenized Stocks | Powered by zVault
 
 ### **Overview**
 
-zMAG7 (Zoth Magnificent Seven) is an equal-weighted basket vault by Zoth that provides onchain exposure to seven leading US-listed technology companies through a single position. Built on Coinbase US Tokenized Stocks on Base, it spans AI, cloud computing, semiconductors, consumer technology, digital advertising, e-commerce, and electric mobility. Eligible users can fund zMAG7 with stablecoins and hold their position in a self-custody wallet, without requiring a traditional brokerage account. zMAG7 does not represent direct ownership of the underlying shares.
+zMAG7 holders have a proportional claim on the vault's holdings of Coinbase tokenized stock tokens. zMAG7 does not give direct ownership of, or shareholder rights in, the underlying shares. Built on Coinbase US Tokenized Stocks on Base, it spans AI, cloud computing, semiconductors, consumer technology, digital advertising, e-commerce, and electric mobility. Eligible users can fund zMAG7 with stablecoins and hold their position in a self-custody wallet, without requiring a traditional brokerage account. zMAG7 does not represent direct ownership of the underlying shares.
 
 Each underlying Coinbase US Tokenized Stock is issued as a B20 token on Base, an extension of the ERC-20 standard designed for real-world assets. Each token is uniquely identified onchain by its contract address rather than its ticker or symbol. At issuance, each token is backed one-to-one by the corresponding underlying share, with its token multiplier subsequently adjusted to reflect applicable corporate actions.
 

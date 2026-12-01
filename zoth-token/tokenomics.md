@@ -4,7 +4,7 @@ For information purposes only. Not an offer to sell or a solicitation to buy any
 
 **Executive Summary**
 
-Zoth token is the value-capture instrument of the Zoth stack. Protocol revenue across zPayments, zVaults, and zAI funds a quarterly open-market buyback of Zoth token. The full amount repurchased is distributed to staked holders. Token demand tracks that revenue: as protocol volume grows, the buyback grows with it.
+ZOTH is the governance and utility token of the Zoth protocol. It is used to vote on protocol proposals, to stake for fee discounts and service tiers, and to pay protocol fees and zAI usage credits. ZOTH confers no right to protocol revenue, profits, buybacks or distributions.
 
 Supply is capped at the 1,000,000,000 Zoth token minted at genesis. The protocol issues no tokens beyond that mint and burns none.
 
@@ -26,20 +26,20 @@ Staked Zoth token sets the economics at every layer of the Zoth stack. Benefits 
 
 | **Layer**     | **What sZOTH unlocks**                                                                                                                                                                                                                         |
 | ------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **zVaults**   | <p>•  Priority allocation when new vault strategies open.</p><p>•  Asset managers stake 250,000 to 1,000,000 Zoth token to list a tokenized fund.</p><p>•  Listing is backed by a slashable sZOTH bond, routed to stakers on a breach.</p>     |
-| **zTokens**   | <p>•  Base yield, with an added boost reserved for sZOTH holders.</p><p>•  Mint fees discounted 25% to 100% by tier.</p><p>•  Redemption fees discounted for stakers.</p><p>•  25% to 100% discount on the zVaults platform fee by tier.</p>   |
+| **zVaults**   | <p>•  Priority allocation when new vault strategies open.</p><p>•  Asset managers stake 250,000 to 1,000,000 Zoth token to list a tokenized fund.</p><p>•  Slashed bonds are paid to holders of the affected vault.</p>                        |
+| **zTokens**   | <p>•  Mint, redemption and platform fee discounts by tier.</p><p>•  Mint fees discounted 25% to 100% by tier.</p><p>•  Redemption fees discounted for stakers.</p><p>•  25% to 100% discount on the zVaults platform fee by tier.</p>          |
 | **zPayments** | <p>•  FX and settlement fees rebated 10% to 100% by tier.</p><p>•  Priority routing and service for sZOTH holder transactions.</p><p>•  Payment providers post a slashable sZOTH bond to integrate.</p>                                        |
 | **zAI**       | <p>•  Agent access from the Silver tier upward.</p><p>•  Zoth token consumed as usage credits, discounted for stakers.</p><p>•  Executes zVaults and zPayments actions for the user.</p><p>•  CFO agent to manage, pay, and send invoices.</p> |
 
 \
-**Protocol layer utilities.** Utilities that lock supply and scale with platform usage.
+**Protocol-layer utilities.** Utilities that lock supply and scale with platform usage.
 
-| **Mechanism**             | **How it works**                                                                                                           | **Effect on Zoth token**                                      |
-| ------------------------- | -------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------- |
-| Staked safety module      | An opt-in sZOTH pool backstops a vault shortfall or a zToken de-peg, for an added share of protocol fees.                  | Converts staking into risk capital and deepens locked supply. |
-| sZOTH as collateral       | sZOTH is accepted as collateral inside zVaults and can be borrowed against.                                                | Removes the opportunity cost of locking Zoth token.           |
-| Fee payment in Zoth token | Settlement, mint, and redemption fees are payable in Zoth token at a discount, and route into the sZOTH distribution pool. | Per-transaction demand that scales with volume.               |
-| Agentic spend metering    | zAI transaction and API limits scale with sZOTH held. Zoth token is consumed as credits.                                   | Usage-linked demand from the agent layer.                     |
+| **Mechanism**             | **How it works**                                                                                                           | **Purpose**                                                                       |
+| ------------------------- | -------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- |
+| Staked safety module      | An opt-in sZOTH pool may be applied to cover a vault shortfall. Pool participants receive no share of protocol fees.       | Supports vault solvency.                                                          |
+| sZOTH as collateral       | sZOTH is accepted as collateral inside zVaults and can be borrowed against.                                                | Lets stakers use sZOTH as collateral.                                             |
+| Fee payment in Zoth token | Settlement, mint, and redemption fees are payable in Zoth token at a discount, and route into the sZOTH distribution pool. | <p></p><p>Fees paid in ZOTH are discounted and sent to the protocol treasury.</p> |
+| Agentic spend metering    | zAI transaction and API limits scale with sZOTH held. Zoth token is consumed as credits.                                   | Meters zAI usage.                                                                 |
 
 _sZOTH is transferable and represents a share of the Zoth token in the staking contract. Buyback Zoth token is added to the contract each quarter, raising the Zoth token that each sZOTH redeems for. Unstaking carries a 2% withdrawal fee, retained in the contract for remaining holders, with no cooldown._
 

@@ -37,6 +37,7 @@ The following are considered restricted jurisdictions:
 * Myanmar
 * Nicaragua
 * North Korea
+* Republic of Korea
 * Northern Cyprus
 * Russia
 * Somalia

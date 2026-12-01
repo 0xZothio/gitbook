@@ -29,12 +29,12 @@ Zoth is building a full-stack stablecoin neobank, an integrated financial infras
 
 Institutional adoption of stablecoin-based banking services remains limited. The challenge is even more acute across the Global South, where local currency volatility compounds the problem and institutions remain underserved by traditional banking infrastructure that is too slow, too rigid, and poorly suited to their scale and pace of growth.
 
-Zoth is purpose-built to close this gap. As a full-stack stablecoin neobank, Zoth is built on enterprise-grade rails that protect payment flows, counterparties, and corridor activity from public exposure, while remaining fully accessible to the institutions, enterprises, and financial systems driving the next wave of Global South growth. By combining the accessibility of a neobank with enterprise-grade security, regulated infrastructure, and compliant-by-design architecture, Zoth delivers a new financial layer for institutions operating across borders.
+Zoth is purpose-built to close this gap. As a full-stack stablecoin neobank, Zoth is built on enterprise-grade rails that keep customer data confidential, while transaction and counterparty data remain available to regulators and Travel Rule counterparties as required by law, while remaining fully accessible to the institutions, enterprises, and financial systems driving the next wave of Global South growth. By combining the accessibility of a neobank with enterprise-grade security, regulated infrastructure, and compliant-by-design architecture, Zoth delivers a new financial layer for institutions operating across borders.
 
 The ecosystem is built around five core offerings:
 
-* Earn: Access to sustainable, transparent yield through diversified RWA and DeFi strategies, delivered through a fully auditable, compliant, and institution-ready framework.
-* Send: Instant, near-zero-cost borderless payments through compliant infrastructure optimized for high-frequency, cross-border financial flows.
+* Earn: Access to variable yield from disclosed RWA and DeFi strategies; returns are not guaranteed.
+* Send: Fast, low-cost cross-border payouts, with fees and timing shown per corridor before execution.
 * Credit: Seamless, transparent, and decentralized access to digital lending.
 * Agentic: A machine-native financial layer with infrastructure that enables AI agents and autonomous systems to transact, coordinate, and settle capital securely at scale.
 * Zocta Points: The universal loyalty and coordination layer, connecting and incentivizing participation across the ecosystem for users, businesses, and agents alike.

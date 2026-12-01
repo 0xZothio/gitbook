@@ -1,6 +1,6 @@
 # How to Redeem Zocta Points
 
-Zocta Points are not redeemable before maturity. After maturity, and subject to program rules, Zocta Points may be used across Zoth ecosystem reward categories.
+CLAIM | Zocta Points carry no right to ZOTH. Any future ZOTH distribution is discretionary and will be announced separately with its own eligibility rules and excluded jurisdictions. It may not track points balances.
 
 | **Category** | **Description**                                                                                                       |
 | ------------ | --------------------------------------------------------------------------------------------------------------------- |
