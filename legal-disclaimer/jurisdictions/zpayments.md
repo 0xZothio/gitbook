@@ -13,6 +13,9 @@ Zoth Payments Limited does not onboard clients from, and does not process transa
 
 This section also includes any jurisdiction subject to comprehensive sanctions under measures administered by the Government of Canada, the Office of Foreign Assets Control, the United Nations, the European Union, or HM Treasury, as those measures are amended from time to time.
 
+**Republic of Korea**\
+Zoth Payments Limited does not offer or solicit its services to residents of the Republic of Korea. Payouts in Korean won (KRW) to beneficiaries in the Republic of Korea are delivered by a licensed local payout partner.
+
 ### Enhanced Due Diligence Jurisdictions (FATF Jurisdictions under Increased Monitoring)
 
 Clients and transactions connected to the following 22 jurisdictions, identified by the Financial Action Task Force, are subject to enhanced due diligence and elevated risk scoring under the risk-based approach.

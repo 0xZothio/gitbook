@@ -33,10 +33,10 @@ Zoth is purpose-built to close this gap. As a full-stack stablecoin neobank, Zot
 
 The ecosystem is built around five core offerings:
 
-* Earn: Access to variable yield from disclosed RWA and DeFi strategies; returns are not guaranteed.
-* Send: Fast, low-cost cross-border payouts, with fees and timing shown per corridor before execution.
-* Credit: Seamless, transparent, and decentralized access to digital lending.
-* Agentic: A machine-native financial layer with infrastructure that enables AI agents and autonomous systems to transact, coordinate, and settle capital securely at scale.
-* Zocta Points: The universal loyalty and coordination layer, connecting and incentivizing participation across the ecosystem for users, businesses, and agents alike.
+* Earn (Live): Access to sustainable, transparent yield through diversified RWA and DeFi strategies, delivered through a fully auditable, compliant, and institution-ready framework.
+* Send (Live): Cross-border payouts that convert USDC into local currency through regulated payout partners, designed for high-frequency, cross-border financial flows.
+* Credit (In development): Transparent access to digital lending, planned for a future release.
+* Agentic (In development): A machine-native financial layer being built to enable AI agents and autonomous systems to transact, coordinate, and settle capital within policy and compliance controls.
+* Zocta Points (Live): The universal loyalty and coordination layer…
 
-Zoth provides the institution-grade rails for a new financial internet, one that is compliant by design, and built for both institutional operators and the emerging agentic economy. From enterprise treasury and cross-border settlement to machine-speed financial coordination, Zoth enables capital to move, grow, and settle securely without borders.
+Zoth is building institution-grade rails for a new financial internet, designed with compliance controls for both institutional operators and the emerging agentic economy. From enterprise treasury and cross-border settlement today to agentic financial coordination in future, Zoth aims to help capital move, grow, and settle securely across borders.

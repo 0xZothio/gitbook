@@ -42,7 +42,7 @@ ZOTH holders may participate in governance through the Zoth DAO, including votin
 
 **7. Staking and Ecosystem Benefit Risks**
 
-Staking ZOTH and receiving sZOTH may provide access to ecosystem benefits, including fee rebates, yield boosts, cashback, priority routing, card-related benefits, concierge services, or AI-agent functionalities, subject to applicable arrangements. Such benefits are not guaranteed and may be subject to eligibility requirements, staking thresholds, protocol functionality, market conditions, governance decisions, or changes to the relevant product or service. Their availability, value, characteristics, or duration may change or be discontinued. Staking ZOTH does not itself establish a guaranteed yield, interest payment, investment return, redemption right, or entitlement to recover the value of tokens staked.
+Staking ZOTH and receiving sZOTH may provide access to ecosystem benefits, including including fee rebates, cashback, priority routing, card-related benefits, concierge services, or AI-agent functionalities, subject to applicable arrangements. Such benefits are not guaranteed and may be subject to eligibility requirements, staking thresholds, protocol functionality, market conditions, governance decisions, or changes to the relevant product or service. Their availability, value, characteristics, or duration may change or be discontinued. Staking ZOTH does not itself establish a guaranteed yield, interest payment, investment return, redemption right, or entitlement to recover the value of tokens staked.
 
 **8. Token Functionality and Development Risks**
 
@@ -74,7 +74,7 @@ Underlying assets may be subject to transfer restrictions, legal or regulatory l
 
 **14. Yield, Lending, and Return Risks**
 
-Any staking-related benefit, fee rebate, yield boost, cashback, or other ecosystem benefit associated with ZOTH is subject to applicable arrangements and may be modified, reduced, suspended, or discontinued. Such benefits do not constitute a guaranteed return, interest payment, or entitlement to investment income from Metaco Intelligence Foundation or any affiliated entity. Yield, interest, return, or repayment associated with a separate investment, lending, credit, vault, or other financial product is governed by its applicable documentation and involves risks distinct from holding or staking ZOTH.
+Any staking-related benefit, fee rebate, cashback, or other ecosystem benefit associated with ZOTH is subject to applicable arrangements and may be modified, reduced, suspended, or discontinued. Such benefits do not constitute a guaranteed return, interest payment, or entitlement to investment income from Metaco Intelligence Foundation or any affiliated entity. Yield, interest, return, or repayment associated with a separate investment, lending, credit, vault, or other financial product is governed by its applicable documentation and involves risks distinct from holding or staking ZOTH.
 
 Any yield, reward, interest, return, or other economic benefit may be variable, may be reduced or discontinued, and may depend on market conditions, strategy performance, borrower payments, protocol activity, fees, incentives, or other factors. Advertised, estimated, target, or historical returns are not guaranteed.
 

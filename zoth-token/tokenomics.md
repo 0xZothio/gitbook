@@ -8,11 +8,11 @@ ZOTH is the governance and utility token of the Zoth protocol. It is used to vot
 
 Supply is capped at the 1,000,000,000 Zoth token minted at genesis. The protocol issues no tokens beyond that mint and burns none.
 
-Holders stake Zoth token to mint sZOTH, a transferable token that represents a share of the Zoth token held in the staking contract. sZOTH carries every hold-to-access benefit, appreciates as buyback Zoth token enters the contract, and measures voting power in governance.
+Holders can stake ZOTH to receive sZOTH, a non-transferable receipt token representing ZOTH held in the staking contract. sZOTH carries the hold-to-access benefits described below and measures voting power in governance. sZOTH does not increase in value from buybacks or protocol revenue.
 
 **Token Overview**
 
-Zoth token is an ERC-20 token on Ethereum. Total supply is fixed at 1,000,000,000 tokens, minted once at genesis. Staking Zoth token mints sZOTH, a transferable token that represents a share of the Zoth token held in the staking contract. The amount minted depends on the contract's current Zoth token balance, so each sZOTH tracks a share of a growing pool. Buyback Zoth token flows into the contract, raising the Zoth token that backs each sZOTH over time. sZOTH balance sets the Zoth Club membership tier and measures voting power. The fixed-supply policy is stated in full under Supply Policy.
+ZOTH is an ERC-20 token on Ethereum. Total supply is fixed at 1,000,000,000 tokens, minted once at genesis. Staking ZOTH mints non-transferable sZOTH, representing ZOTH held in the staking contract. sZOTH does not accrue buybacks, fees, or revenue. sZOTH balance sets the Zoth Club membership tier and measures voting power.
 
 **Distribution and Vesting**
 
@@ -32,17 +32,25 @@ Staked Zoth token sets the economics at every layer of the Zoth stack. Benefits 
 | **zAI**       | <p>•  Agent access from the Silver tier upward.</p><p>•  Zoth token consumed as usage credits, discounted for stakers.</p><p>•  Executes zVaults and zPayments actions for the user.</p><p>•  CFO agent to manage, pay, and send invoices.</p> |
 
 \
-**Protocol-layer utilities.** Utilities that lock supply and scale with platform usage.
+**Protocol-layer utilities.** How ZOTH and sZOTH are used within the protocol.
 
-| **Mechanism**             | **How it works**                                                                                                           | **Purpose**                                                                       |
-| ------------------------- | -------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- |
-| Staked safety module      | An opt-in sZOTH pool may be applied to cover a vault shortfall. Pool participants receive no share of protocol fees.       | Supports vault solvency.                                                          |
-| sZOTH as collateral       | sZOTH is accepted as collateral inside zVaults and can be borrowed against.                                                | Lets stakers use sZOTH as collateral.                                             |
-| Fee payment in Zoth token | Settlement, mint, and redemption fees are payable in Zoth token at a discount, and route into the sZOTH distribution pool. | <p></p><p>Fees paid in ZOTH are discounted and sent to the protocol treasury.</p> |
-| Agentic spend metering    | zAI transaction and API limits scale with sZOTH held. Zoth token is consumed as credits.                                   | Meters zAI usage.                                                                 |
+| **Mechanism**             | **How it works**                                                                                                     | **Purpose**                                                                       |
+| ------------------------- | -------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- |
+| Staked safety module      | An opt-in sZOTH pool may be applied to cover a vault shortfall. Pool participants receive no share of protocol fees. | Supports vault solvency.                                                          |
+| sZOTH as collateral       | sZOTH is accepted as collateral inside zVaults and can be borrowed against.                                          | Lets stakers use sZOTH as collateral.                                             |
+| Fee payment in Zoth token | Settlement, mint, and redemption fees are payable in ZOTH at a discount and are sent to the protocol treasury.       | <p></p><p>Fees paid in ZOTH are discounted and sent to the protocol treasury.</p> |
+| Agentic spend metering    | zAI transaction and API limits scale with sZOTH held. Zoth token is consumed as credits.                             | Meters zAI usage.                                                                 |
 
-_sZOTH is transferable and represents a share of the Zoth token in the staking contract. Buyback Zoth token is added to the contract each quarter, raising the Zoth token that each sZOTH redeems for. Unstaking carries a 2% withdrawal fee, retained in the contract for remaining holders, with no cooldown._
+sZOTH is non-transferable and represents ZOTH held in the staking contract. Unstaking carries a 2% withdrawal fee, sent to the protocol treasury, with no cooldown. Any ZOTH buybacks are made at the Foundation's discretion under the Buyback Policy below and are not distributed to sZOTH holders.
 
+**Buyback Policy**\
+Metaco Intelligence Foundation may, at its sole discretion, repurchase ZOTH on the open market. Buybacks are not scheduled or guaranteed, and may be changed, suspended, or stopped at any time. Repurchased ZOTH is not distributed to ZOTH or sZOTH holders. The Foundation will publicly disclose each completed buyback within 7 days. Buybacks are suspended while the Foundation or its affiliates hold material non-public information about ZOTH or the protocol.\
+\
+**Governance**\
+Scope: ZOTH governance covers \[protocol matters in scope]. It does not cover \[matters out of scope].\
+Mechanics: Voting power equals sZOTH held at a snapshot taken when a proposal opens. A proposal passes if at least \[X]% of circulating supply votes and \[X]% of votes cast are in favour.\
+Timeline: Until governance launches, targeted for \[quarter/year], governance decisions are made by Metaco Intelligence Foundation.\
+\
 **Risk Factors and Legal Disclaimer**
 
 This document is for information purposes only. It is not an offer to sell, or a solicitation of an offer to buy, any token or security, and it is not investment, legal, tax, or financial advice.

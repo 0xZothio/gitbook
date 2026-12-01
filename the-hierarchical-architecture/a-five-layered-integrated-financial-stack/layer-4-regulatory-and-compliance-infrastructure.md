@@ -1,6 +1,6 @@
 # Layer 4: Regulatory and Compliance Infrastructure
 
-The fourth layer provides the regulatory and compliance foundation of the Zoth ecosystem, designed to operate across jurisdictions while meeting the standards required for institution-grade financial infrastructure.
+The fourth layer provides the Regulatory and Compliance Infrastructure provides the regulatory foundation for the ecosystem. zPayments is operated by Zoth Payments Limited, which is registered with FINTRAC as a money services business. Certain products rely on licensed third-party partners and regulated fund structures; any licences held by those partners belong to them, not to Zoth.
 
 At its core, this layer embeds compliance directly into the architecture, enabling Zoth to scale responsibly, integrate with traditional financial systems, and support cross-border financial activity with regulatory certainty.
 
