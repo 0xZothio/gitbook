@@ -44,12 +44,17 @@ Staked Zoth token sets the economics at every layer of the Zoth stack. Benefits 
 sZOTH is non-transferable and represents ZOTH held in the staking contract. Unstaking carries a 2% withdrawal fee, sent to the protocol treasury, with no cooldown. Any ZOTH buybacks are made at the Foundation's discretion under the Buyback Policy below and are not distributed to sZOTH holders.
 
 **Buyback Policy**\
-Metaco Intelligence Foundation may, at its sole discretion, repurchase ZOTH on the open market. Buybacks are not scheduled or guaranteed, and may be changed, suspended, or stopped at any time. Repurchased ZOTH is not distributed to ZOTH or sZOTH holders. The Foundation will publicly disclose each completed buyback within 7 days. Buybacks are suspended while the Foundation or its affiliates hold material non-public information about ZOTH or the protocol.\
-\
-**Governance**\
-Scope: ZOTH governance covers \[protocol matters in scope]. It does not cover \[matters out of scope].\
-Mechanics: Voting power equals sZOTH held at a snapshot taken when a proposal opens. A proposal passes if at least \[X]% of circulating supply votes and \[X]% of votes cast are in favour.\
-Timeline: Until governance launches, targeted for \[quarter/year], governance decisions are made by Metaco Intelligence Foundation.\
+Metaco Intelligence Foundation may, at its sole discretion, repurchase ZOTH on the open market. Buybacks are not scheduled or guaranteed, and may be changed, suspended, or stopped at any time. Repurchased ZOTH is not distributed to ZOTH or sZOTH holders. The Foundation will publicly disclose each completed buyback within 7 days. Buybacks are suspended while the Foundation or its affiliates hold material non-public information about ZOTH or the protocol.
+
+**Governance**
+
+&#x20; 1\. Scope: what ZOTH holders can vote on, and what stays with the Foundation (for example, contract upgrades and emergency actions).
+
+&#x20; 2\. Process: how a proposal moves from submission to execution, including where it is posted, who can submit (and any minimum holding), the discussion and voting periods, and how a passed vote is executed (on-chain or by the Foundation multisig).
+
+&#x20; 3\. Mechanics: quorum, approval threshold, how voting power is counted (ZOTH or sZOTH, and whether delegation is allowed), and how these parameters can be changed.
+
+&#x20; 4\. Timeline: the month and year governance goes live, and the month and year of each later step in handing control to holders.\
 \
 **Risk Factors and Legal Disclaimer**
 
