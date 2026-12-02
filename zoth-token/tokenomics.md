@@ -12,7 +12,7 @@ Holders can stake ZOTH to receive sZOTH, a non-transferable receipt token repres
 
 **Token Overview**
 
-ZOTH is an ERC-20 token on Ethereum. Total supply is fixed at 1,000,000,000 tokens, minted once at genesis. Staking ZOTH mints non-transferable sZOTH, representing ZOTH held in the staking contract. sZOTH does not accrue buybacks, fees, or revenue. sZOTH balance sets the Zoth Club membership tier and measures voting power.
+ZOTH is an ERC-20 token on Ethereum. Total supply is fixed at 1,000,000,000 tokens, minted once at genesis. The ZOTH contract is non-upgradeable and has no mint, pause, blacklist or owner functions. ZOTH and the sZOTH staking contract were audited by Sherlock. Staking ZOTH mints non-transferable sZOTH, representing ZOTH held in the staking contract. sZOTH does not accrue buybacks, fees, or revenue. sZOTH balance sets the Zoth Club membership tier and measures voting power.
 
 **Distribution and Vesting**
 
