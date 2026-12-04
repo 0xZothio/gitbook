@@ -16,7 +16,7 @@ ZOTH is an ERC-20 token on Ethereum. Total supply is fixed at 1,000,000,000 toke
 
 **Distribution and Vesting**
 
-From supply and allocation to vesting and unlocks, get a clear view of how Zoth token is distributed and released over time.&#x20;
+ZOTH supply, allocation and vesting details, including unlock schedules, will be published before the Token Generation Event.
 
 <figure><img src="../.gitbook/assets/image (36).png" alt=""><figcaption></figcaption></figure>
 
