@@ -1,4 +1,4 @@
-# User Responsibilities And Risk Disclosure
+# User Responsibilities and Risk Disclosure
 
 This User Responsibilities and Risk Disclosure (the “Disclosure”) describes important risks associated with accessing or using the Zoth website, protocol, products, services, digital assets, and related features (collectively, the “Services”). It is intended to be read together with the applicable terms of use, product terms, offering documents, asset information, and any product-specific risk disclosures. This Disclosure does not describe every risk that may apply to every product or user.
 
@@ -34,7 +34,7 @@ Any valuation, indicative price, yield, return, or performance information may b
 
 **Nature and Rights of the ZOTH Token**
 
-ZOTH is a governance and staking token of the Zoth Protocol. It does not represent equity, debt, ownership, a deposit, or any financial claim against ZOTH is issued by Metaco Intelligence Foundation, a private interest foundation incorporated in Panama. zVault's business is operated by Metaco Intelligence Corporation (Panama) and zPayments by Zoth Payments Limited (Canada). Holding ZOTH does not entitle you to dividends, profits, revenues, repayment, redemption, repurchase, or any other payment from the Foundation or an affiliated entity. Its value is determined by market forces and may be affected by demand, supply, market sentiment, protocol adoption, ecosystem activity, and other factors. ZOTH has no guaranteed value, and you may lose some or all of the value of your tokens.
+ZOTH is a governance and staking token of the Zoth Protocol. It does not represent equity, debt, ownership, a deposit, or any financial claim against Metaco Intelligence Foundation or any affiliated entity. ZOTH is issued by Metaco Intelligence Foundation, a private interest foundation incorporated in Panama (the 'Foundation')."Holding ZOTH does not entitle you to dividends, profits, revenues, repayment, redemption, repurchase, or any other payment from the Foundation or an affiliated entity. Its value is determined by market forces and may be affected by demand, supply, market sentiment, protocol adoption, ecosystem activity, and other factors. ZOTH has no guaranteed value, and you may lose some or all of the value of your tokens.
 
 **6. Governance Risks**
 

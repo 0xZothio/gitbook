@@ -33,7 +33,7 @@ Zoth is purpose-built to close this gap. As a full-stack stablecoin neobank, Zot
 
 The ecosystem is built around five core offerings:
 
-* Earn (Live): Access to sustainable, transparent yield through diversified RWA and DeFi strategies, delivered through a fully auditable, compliant, and institution-ready framework.
+* Earn (Live): Access to variable yield/returns from disclosed RWA and DeFi strategies; returns are not guaranteed and are delivered through a fully auditable, compliant, and institution-ready framework.
 * Send (Live): Cross-border payouts that convert USDC into local currency through regulated payout partners, designed for high-frequency, cross-border financial flows.
 * Credit (In development): Transparent access to digital lending, planned for a future release.
 * Agentic (In development): A machine-native financial layer being built to enable AI agents and autonomous systems to transact, coordinate, and settle capital within policy and compliance controls.

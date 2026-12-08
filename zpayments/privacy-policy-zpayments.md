@@ -1,4 +1,4 @@
-# PRIVACY POLICY
+# Privacy Policy - zPayments
 
 1. **INTRODUCTION**
 
@@ -6,15 +6,15 @@ Welcome to zPayments.
 
 This Privacy Policy ("Privacy Policy") explains how Zoth Payments Limited ( the "Company", "we", "our" or "us") which operates the zPayments platform, collects, uses, stores, shares and protects your Personal Information when you access or use our website, APIs, dashboards, portals, applications and other services that facilitate stablecoin-funded fiat payouts through the payment infrastructure and settlement network operated by or integrated with Zoth Payments Limited (collectively, the "Services").
 
-We recognise the importance of protecting your privacy and are committed to handling your Personal Information responsibly and in accordance with applicable laws. We maintain administrative, technical and organisational measures designed to safeguard your Personal Information from unauthorised access, disclosure, alteration, misuse or loss.
+We recognize the importance of protecting your privacy and are committed to handling your Personal Information responsibly and in accordance with applicable laws. We maintain administrative, technical and organizational measures designed to safeguard your Personal Information from unauthorized access, disclosure, alteration, misuse or loss.
 
 This Privacy Policy should be read together with our Terms of Use and forms an integral part thereof. By accessing or using the Services, creating an account, or otherwise providing your Personal Information, you acknowledge that you have read and understood this Privacy Policy and consent to the collection, use and disclosure of your Personal Information as described herein.<br>
 
 2. **INFORMATION WE COLLECT**
 
-To provide our Services, comply with legal and regulatory obligations, prevent fraud and maintain the security of our Platform, we collect Personal Information directly from you, automatically through your use of the Services and, where permitted by applicable law, , from authorised third parties.
+To provide our Services, comply with legal and regulatory obligations, prevent fraud and maintain the security of our Platform, we collect Personal Information directly from you, automatically through your use of the Services and, where permitted by applicable law, from authorized third parties.
 
-The Personal Information we collect may include your name, residential or business address, email address, telephone number, date of birth, nationality, government-issued identification documents, tax identification details, photographs, company registration information, beneficial ownership details and information relating to authorised representatives where you are acting on behalf of a legal entity.
+The Personal Information we collect may include your name, residential or business address, email address, telephone number, date of birth, nationality, government-issued identification documents, tax identification details, photographs, company registration information, beneficial ownership details and information relating to authorized representatives where you are acting on behalf of a legal entity.
 
 Where necessary to facilitate transactions, we may also collect financial and payment-related information, including bank account details, beneficiary information, payment instructions, settlement records, transaction history, payout information and details relating to supported stablecoins.
 
@@ -44,7 +44,7 @@ Where permitted by applicable law, we may also use aggregated or de-identified i
 
 5. **DISCLOSURE OF PERSONAL INFORMATION**
 
-We do not sell your Personal Information. However, we may disclose or otherwise make Personal Information available to third parties where reasonably necessary to provide, operate, maintain, secure or improve the Services, facilitate transactions, comply with applicable legal or regulatory requirements, prevent fraud or misuse, or protect the rights, property, security or legitimate business interests of Zoth Payments Limited, its users and its business partners.&#x20;
+We do not sell your Personal Information. However, we may disclose or otherwise make Personal Information available to third parties where reasonably necessary to provide, operate, maintain, secure or improve the Services, facilitate transactions, comply with applicable legal or regulatory requirements, prevent fraud or misuse, or protect the rights, property, security or legitimate business interests of Zoth Payments Limited, its users and its business partners;
 
 Your Personal Information may be shared with banking partners, payment processors, settlement providers, liquidity providers, blockchain infrastructure providers, cloud service providers, identity verification and compliance vendors, fraud prevention providers, technology providers, professional advisers, auditors, insurers, affiliates and other service providers engaged to support the operation of the Platform.
 
@@ -54,13 +54,13 @@ Where Personal Information is shared with third parties, we take reasonable step
 
 6. **CROSS-BORDER DATA TRANSFERS**
 
-Your Personal Information may be transferred to, stored in and processed in jurisdictions outside the jurisdiction in which you are located in connection with the provision and operation of the Services. Such jurisdictions may include jurisdictions in which our payout partners, payment service provider counterparties, compliance and screening vendors, technology providers and other service providers operate.&#x20;
+Your Personal Information may be transferred to, stored in and processed in jurisdictions outside the jurisdiction in which you are located in connection with the provision and operation of the Services. Such jurisdictions may include jurisdictions in which our payout partners, payment service provider counterparties, compliance and screening vendors, technology providers and other service providers operate;
 
-Where Personal Information is transferred to or processed in another jurisdiction, Zoth Payments Limited relies on appropriate transfer mechanisms and safeguards in accordance with  applicable data protection laws.&#x20;
+Where Personal Information is transferred to or processed in another jurisdiction, Zoth Payments Limited relies on appropriate transfer mechanisms and safeguards in accordance with applicable data protection laws;
 
-Where Personal Information is transferred from the European Economic Area (EEA) or the United Kingdom (UK) to Canada, Zoth Payments Limited relies, where applicable, on the relevant adequacy decision recognising Canada as providing an adequate level of protection for the relevant transfer.&#x20;
+Where Personal Information is transferred from the European Economic Area (EEA) or the United Kingdom (UK) to Canada, Zoth Payments Limited relies, where applicable, on the relevant adequacy decision recognizing Canada as providing an adequate level of protection for the relevant transfer;
 
-Where Personal Information is transferred onward from Canada to recipients located outside Canada, the EEA, the UK or another jurisdiction recognised as providing an adequate level of protection under applicable law, Zoth Payments Limited will implement an appropriate transfer mechanism or safeguard where required by applicable law. Such safeguards may include the Standard Contractual Clauses approved by the European Commission and, where applicable, the UK International Data Transfer Addendum, together with any assessment or other measures required under applicable law.&#x20;
+Where Personal Information is transferred onward from Canada to recipients located outside Canada, the EEA, the UK or another jurisdiction recognized as providing an adequate level of protection under applicable law, Zoth Payments Limited will implement an appropriate transfer mechanism or safeguard where required by applicable law. Such safeguards may include the Standard Contractual Clauses approved by the European Commission and, where applicable, the UK International Data Transfer Addendum, together with any assessment or other measures required under applicable law;
 
 The categories of recipients your Personal Information may be transferred to includes: (i) payout partners who receive and disburse funds in connection with your payment instructions;; (ii)compliance and screening vendors who assist identity verification, sanctions screening and fraud prevention and related compliance activities; (iii) and payment service provider counterparties and other financial or technology service providers involved in processing or facilitating your transactions.
 
@@ -70,9 +70,9 @@ You may request a copy of, or further information regarding the applicable trans
 
 Certain features of the Services rely on public blockchain networks. These networks operate independently of zPayments and we do not own, control or manage them.
 
-Transactions recorded on a blockchain, including wallet addresses, transaction hashes and certain transaction details, may be publicly accessible and permanently recorded. Although this information may not directly identify an individual, it may be capable of identifying a person when combined with other available information. Because blockchain records are generally immutable, Because blockchain records may be immutable, zPayments may not be able to modify, delete or remove information once it has been permanently recorded on a public blockchain.&#x20;
+Transactions recorded on a blockchain, including wallet addresses, transaction hashes and certain transaction details, may be publicly accessible and permanently recorded. Although this information may not directly identify an individual, it may be capable of identifying a person when combined with other available information. Because blockchain records are generally immutable, because blockchain records may be immutable, zPayments may not be able to modify, delete or remove information once it has been permanently recorded on a public blockchain;
 
-Zoth Payments Limited  may associate a verified user's identity with their blockchain wallet address and transaction history where reasonably necessary for compliance, fraud prevention, risk management, transaction monitoring or other purposes permitted by applicable law.  <br>
+Zoth Payments Limited may associate a verified user's identity with their blockchain wallet address and transaction history were reasonably necessary for compliance, fraud prevention, risk management, transaction monitoring or other purposes permitted by applicable law. <br>
 
 8. **COMPLIANCE AND REGULATORY MONITORING**
 
@@ -82,17 +82,17 @@ Such information may be disclosed to competent regulatory authorities, law enfor
 
 9. **DATA RETENTION**
 
-Personal information shall be retained for 5 years following account closure or the last transaction for AML/CTF.&#x20;
+Personal information shall be retained for 5 years following account closure or the last transaction for AML/CTF;
 
 1. Comply with applicable legal, tax, accounting, AML, CTF, sanctions, regulatory, audit and record-keeping obligations;
 2. Resolve disputes and enforce agreements; and
 3. Protect the legal rights and interests of zPayments.
 
-Certain information may be retained beyond termination of access to the Services where required by applicable law or regulatory authorities. Upon expiry of applicable retention periods, personal information will be securely deleted or anonymised in accordance with our internal data management procedures.<br>
+Certain information may be retained beyond termination of access to the Services where required by applicable law or regulatory authorities. Upon expiry of applicable retention periods, personal information will be securely deleted or anonymized in accordance with our internal data management procedures.<br>
 
 10. **DATA SECURITY**
 
-We maintain appropriate administrative, technical and organisational measures designed to protect Personal Information against unauthorised access, disclosure, alteration, misuse, loss or destruction. These measures include access controls, encryption technologies, authentication procedures, secure network infrastructure, system monitoring and periodic security assessments.
+We maintain appropriate administrative, technical and organizational measures designed to protect Personal Information against unauthorized access, disclosure, alteration, misuse, loss or destruction. These measures include access controls, encryption technologies, authentication procedures, secure network infrastructure, system monitoring and periodic security assessments.
 
 While we continually review and enhance our security practices, no method of transmitting or storing information electronically can be guaranteed to be completely secure. Accordingly, we cannot guarantee the absolute security of Personal Information, and users provide information to us at their own risk.<br>
 
@@ -116,7 +116,7 @@ Please note that certain rights may be limited or overridden by applicable legal
 
 13. **COOKIES AND TRACKING TECHNOLOGIES**
 
-zPayments may use cookies, web beacons, pixels and similar tracking technologies to operate and improve the Website and Platform, analyse usage patterns and support security and fraud prevention. Users may configure their browser settings to decline cookies, although this may affect the functionality and performance of the Services.
+zPayments may use cookies, web beacons, pixels and similar tracking technologies to operate and improve the Website and Platform, analyze usage patterns and support security and fraud prevention. Users may configure their browser settings to decline cookies, although this may affect the functionality and performance of the Services.
 
 zPayments does not use tracking technologies to serve targeted advertising to users.<br>
 

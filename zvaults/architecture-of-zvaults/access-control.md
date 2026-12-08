@@ -13,7 +13,7 @@ Every guarded action in the protocol checks a role against a single contract, `Z
 | `REDEMPTION_VAULT_ADMIN_ROLE`   | Ops wallet (MPC)           | Approve and reject redemption requests. Configure redemption fees. Set `requestRedeemer` address. Pause `RedemptionVault`.        |
 | `GREENLIST_OPERATOR_ROLE`       | Compliance wallet (MPC)    | Grant or revoke `GREENLISTED_ROLE` for individual addresses.                                                                      |
 | `BLACKLIST_OPERATOR_ROLE`       | Compliance wallet (MPC)    | Grant or revoke `BLACKLISTED_ROLE` for individual addresses.                                                                      |
-| `GREENLISTED_ROLE`              | Greenlisted user wallet    | Required to call `depositInstant`, `depositRequest`, `redeemInstant`, `redeemRequest`. Fiat redemptions always require this role. |
+| `GREENLISTED_ROLE`              | Green listed user wallet   | Required to call `depositInstant`, `depositRequest`, `redeemInstant`, `redeemRequest`. Fiat redemptions always require this role. |
 | `BLACKLISTED_ROLE`              | Blocked wallet             | Prevents deposits, redemptions, and `zTOKEN` transfers, both send and receive.                                                    |
 | `MINT_OPERATOR_ROLE`            | `DepositVault` contract    | Can call `zTOKEN.mint()`. Assigned automatically to `DepositVault` at deployment.                                                 |
 | `BURN_OPERATOR_ROLE`            | `RedemptionVault` contract | Can call `zTOKEN.burn()`. Assigned automatically to `RedemptionVault` at deployment.                                              |

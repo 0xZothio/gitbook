@@ -10,7 +10,7 @@ USDC is held in a segregated wallet on ForDefi, secured by multi-party computati
 | Deposit sources   | Only wallet addresses recorded and verified at onboarding                        |
 | Deposit detection | On-chain listener, monitored continuously                                        |
 | Wallet screening  | Blockchain analytics on every wallet, run on Chainalysis at the Zoth group level |
-| Threat monitoring | Real-time monitoring by Cyvers                                                   |
+| Threat monitoring | Real-time monitoring by Blockaid                                                 |
 | Audits            | Contracts audited by Entersoft                                                   |
 
 ### **Operational security**

@@ -11,7 +11,7 @@ Verification is carried out through Sumsub, embedded in the product.
 | Government identity document                                                  | Legal entity name, registration number and country of incorporation                                                                        |
 | Address verification where the risk profile or destination market requires it | Registered address and nature of business                                                                                                  |
 | Politically exposed person, sanctions and adverse media screening             | Ultimate beneficial owners, directors and authorised signatories identified                                                                |
-| Risk assessment producing a low, medium or high classification                | Every beneficial owner, director and authorised representative screened for sanctions, politically exposed person status and adverse media |
+| Risk assessment producing a low, medium or high classification                | Every beneficial owner, director and authorized representative screened for sanctions, politically exposed person status and adverse media |
 
 Approval authority rises with the risk classification. Low risk is approved by a compliance analyst, medium risk by a compliance manager, and high risk by the head of compliance with enhanced due diligence required.
 

@@ -1,4 +1,4 @@
-# TERMS OF USE
+# Terms of Use - zPayments
 
 #### **1. INTRODUCTION**
 
@@ -60,7 +60,7 @@ To access or use the Services, you represent and warrant that:
 4. you are not identified on any sanctions list maintained by the United Nations, the United States Office of Foreign Assets Control (OFAC), the European Union, the United Kingdom, or any other applicable governmental authority;
 5. your access to and use of the Services does not violate any Applicable Law; and
 6. all information provided to zPayments is true, accurate, complete, and not misleading.
-7. you will notify zPayments promptly if you become aware that any of the foregoing representations and warranties ceases to be true.
+7. you will notify zPayments promptly if you become aware that any of the foregoing representations and warranties cease to be true.
 8. zPayments reserves the right to refuse access to any person or entity, or restrict access to any jurisdiction, at its sole discretion and in compliance with Applicable Law.
 
 #### **5. ACCOUNT REGISTRATION**
@@ -80,7 +80,7 @@ zPayments shall not be liable for any loss arising from unauthorized access to y
 
 #### **6. KYC, AML AND SANCTIONS COMPLIANCE**
 
-To comply with FINTRAC (the MSB registration number C10001622),  PCMLTFA  requirements, zPayments is required to conduct know-your-customer (KYC), know-your-business (KYB), anti-money laundering (AML), counter-terrorist financing (CTF), sanctions screening, fraud prevention, and other compliance reviews. Zoth is required by Canadian law to collect Travel Rule originator data and to report qualifying transactions to FINTRAC.&#x20;
+To comply with FINTRAC (the MSB registration number C10001622),  PCMLTFA  requirements, zPayments is required to conduct know-your-customer (KYC), know-your-business (KYB), anti-money laundering (AML), counter-terrorist financing (CTF), sanctions screening, fraud prevention, and other compliance reviews. Zoth is required by Canadian law to collect Travel Rule originator data and to report qualifying transactions to FINTRAC;
 
 You agree to provide any information, documents, records, or explanations reasonably requested by zPayments in connection with such reviews.
 
@@ -453,6 +453,7 @@ Users may not access or use the Services if they are:
 3. incorporated, organized, or established in a Restricted Jurisdiction;
 4. acting on behalf of a person located in a Restricted Jurisdiction; or
 5. otherwise prohibited from using the Services under Applicable Law.
+6. Residents of Republic of Korea
 
 zPayments may restrict, suspend, or terminate access to the Services in any jurisdiction at any time in order to comply with legal, regulatory, sanctions, compliance, operational, or risk management requirements.
 

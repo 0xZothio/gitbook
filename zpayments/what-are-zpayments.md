@@ -1,10 +1,10 @@
-# What is zPayments?
+# What are zPayments?
 
 zPayments is the payout layer of the Zoth ecosystem. It converts USDC into local fiat currency and delivers it to a beneficiary’s bank account or mobile wallet in the destination market.
 
-A sender deposits USDC into a Zoth custody wallet. Zoth forwards that balance to a regulated regional payout partner, and the partner pays the beneficiary in local currency against a credit facility Zoth holds with them. The sender never funds the payout partner directly. This arrangement is called postfunding, and it means a business does not have to hold a pre-funded balance in every market it pays into.
+A sender deposits USDC into a Zoth custody wallet. Zoth forwards that balance to a regulated regional payout partner, and the partner pays the beneficiary in local currency against a credit facility Zoth holds with them. The sender never funds the payout partner directly. This arrangement is called post funding, and it means a business does not have to hold a pre-funded balance in every market it pays into.
 
-zPayments is custodial. Between deposit and payout the USDC is held by Zoth in a segregated MPC wallet, not in a wallet the sender controls. The custody model is described in Security of zPayments.
+zPayments is custodial. Between deposit and payout, the USDC is held by Zoth in a segregated MPC wallet, not in a wallet the sender controls. The custody model is described in Security of zPayments.
 
 The service runs in one direction only. zPayments converts USDC to fiat. It does not buy digital assets with fiat, does not convert between digital assets, and does not support cash pickup.
 

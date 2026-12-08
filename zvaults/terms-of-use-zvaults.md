@@ -20,7 +20,7 @@ BY ACCESSING OR USING THE PLATFORM OR INTERACTING WITH ANY zVAULT, YOU ACKNOWLED
 ### 2. zVAULTS AND PLATFORM <a href="#id-2-zvaults-and-platform" id="id-2-zvaults-and-platform"></a>
 
 1. Purely Software and Protocol Interface: The Platform is an open-source, non-custodial software interface to zVault smart contracts. Zoth entities hold admin roles over those contracts, including approving requests, setting fees and limits, pausing, blacklisting and upgrading, as described in the zVaults documentation.
-2. Characterization of zTokens: Each zToken is a purely software-enabled, cryptographic, decentralized ledger entry (token) generated through smart contract mechanics, issued by the relevant zVault to represent your proportional share in that Vault’s assets as described in Section 3. zOPAL tracks the Net Asset Value of the zOPAL Vault. zMAG7 is designed to function as an on-chain synthetic reference or algorithmic index that tracks reference market data feeds provided by third-party, decentralized oracle networks (such as Chainlink or Pyth Network).
+2. Characterization of zTokens: Each zToken is a purely software-enabled, cryptographic, decentralized ledger entry (token) generated through smart contract mechanics, issued by the relevant zVault to represent your proportional share in that Vault’s assets as described in Section 3. zOPAL tracks the Net Asset Value of the zOPAL Vault. zMAG7 is designed based on reference market data feeds provided by third-party, decentralized oracle networks (such as Chainlink or Pyth Network).
 3. Negative Covenant Regarding Equity and Corporate Rights: For the avoidance of any doubt, except for your proportional share in the relevant Vault’s assets, no zToken (including zOPAL and zMAG7) represents, confers, conveys, or embodies:
    1. Any direct, indirect, beneficial, legal, or equitable ownership interest in any public or private corporation, trust, enterprise, partnership, or underlying business entity;
    2. Any equity shares, stocks, common stock, preferred shares, depository receipts, American Depositary Receipts (ADRs), Global Depositary Receipts (GDRs), debt securities, debentures, promissory notes, convertible instruments, bonds, commercial paper, or derivatives issued by any corporate issuer or sovereign entity;
@@ -33,12 +33,12 @@ BY ACCESSING OR USING THE PLATFORM OR INTERACTING WITH ANY zVAULT, YOU ACKNOWLED
 
 This Section applies to all smart-contract-based vault products offered through the website (each a “Vault” and collectively the “zVaults”), including zOPAL and zMAG7. By depositing Digital Assets into any Vault, you confirm that you have read and understood this Section in its entirety.
 
-1. Nature of Vault Products: Each Vault is a smart-contract-based mechanism that accepts deposits of specified Digital Assets (typically stablecoins such as USDC) and issues a receipt token representing your proportional share in the Vault. The value of your zTokens fluctuates based on the Net Asset Value (“NAV”) of the Vault’s underlying assets as reported by the relevant oracle, attestor, or authorised administrator. Vaults are NOT deposit accounts, savings accounts, or bank products. They are not insured by any government deposit insurance scheme. Your deposit is exposed to the full range of risks described in this Section and Section 7.
+1. Nature of Vault Products: Each Vault is a smart-contract-based mechanism that accepts deposits of specified Digital Assets (typically stablecoins such as USDC) and issues a receipt token representing your proportional share in the Vault. The value of your zTokens fluctuates based on the Net Asset Value (“NAV”) of the Vault’s underlying assets as reported by the relevant oracle, attestor, or authorized administrator. Vaults are NOT deposit accounts, savings accounts, or bank products. They are not insured by any government deposit insurance scheme. Your deposit is exposed to the full range of risks described in this Section and Section 7.
 2. Third-Party Fund Manager Risk: Vault assets may be deployed into investment strategies managed by independent third-party fund managers (“Fund Managers”) through third-party protocol infrastructure (such as Enzyme Finance or similar on-chain fund management platforms). The Company does not manage, direct, or control the investment decisions of any Fund Manager. You acknowledge that: (a) the Fund Manager is a separate counterparty with its own operational, financial, and legal risks; (b) the Company has no ability to guarantee or ensure the Fund Manager’s performance, solvency, or compliance; (c) the Fund Manager may change its strategy, fee structure, or operational practices without prior notice to you; and (d) any failure, default, insolvency, or misconduct by the Fund Manager may result in partial or total loss of your deposited assets, for which the Company bears no liability.
-3. NAV and Pricing Risk: The value of your zTokens is determined by the Vault’s NAV, which is calculated off-chain by the Fund Manager or a designated attestor, or on-chain from oracle price feeds. Depending on the Vault’s architecture, the NAV may be published on-chain through an oracle or smart-contract-based mechanism, or it may be maintained and communicated through off-chain systems and updated to the Vault contracts by authorised administrators. The specific NAV delivery mechanism may vary between Vaults and may change over time without prior notice. You acknowledge and accept the following risks regardless of whether the NAV is delivered on-chain or off-chain:
+3. NAV and Pricing Risk: The value of your zTokens is determined by the Vault’s NAV, which is calculated off-chain by the Fund Manager or a designated attestor, or on-chain from oracle price feeds. Depending on the Vault’s architecture, the NAV may be published on-chain through an oracle or smart-contract-based mechanism, or it may be maintained and communicated through off-chain systems and updated to the Vault contracts by authorized administrators. The specific NAV delivery mechanism may vary between Vaults and may change over time without prior notice. You acknowledge and accept the following risks regardless of whether the NAV is delivered on-chain or off-chain:
    * NAV updates are not continuous. They occur periodically (typically once per Business Day) and may be delayed due to market conditions, operational issues, or technical failures. Between updates, the reported NAV may not reflect the true underlying value of Vault assets.
    * Where NAV is delivered through an on-chain oracle, the oracle mechanism is subject to staleness thresholds and tolerance bounds. If the time since the last NAV update exceeds a configured maximum staleness period, certain Vault operations may be paused or may execute at a stale price. Updates falling outside tolerance bounds may be flagged, delayed, or require manual intervention.
-   * Where NAV is maintained off-chain and pushed to smart contracts by authorised administrators, the accuracy, timeliness, and integrity of the NAV depends on the operational practices and systems of the Company and the Fund Manager. Off-chain NAV delivery introduces additional risks including administrator error, system downtime, delayed updates, and potential manipulation by authorised signers.
+   * Where NAV is maintained off-chain and pushed to smart contracts by authorized administrators, the accuracy, timeliness, and integrity of the NAV depends on the operational practices and systems of the Company and the Fund Manager. Off-chain NAV delivery introduces additional risks including administrator error, system downtime, delayed updates, and potential manipulation by authorized signers.
    * Regardless of the delivery mechanism, NAV manipulation, attestor or administrator error, compromised signing keys, or infrastructure failures could result in incorrect NAV reporting, leading to deposits or redemptions at prices that do not reflect the true value of underlying assets. The Company implements safeguards but cannot guarantee that all pricing failures will be prevented or detected in time.
    * Third-party protocol infrastructure fees (such as on-chain fund management platform fees) may cause the NAV to decrease upon initial deposit, meaning your zTokens may initially be worth less than your deposit amount. This is a normal operational cost, not a loss caused by the Company.
 4. Redemption Mechanics and Liquidity Risk: Redemptions from Vaults are NOT instant. You acknowledge and accept the following:
@@ -57,7 +57,7 @@ This Section applies to all smart-contract-based vault products offered through 
 
     \
     The specific fee rates applicable to each Vault are displayed on the Vault interface at the time of deposit and may be updated from time to time. Published yield or APY figures are estimates only and are presented before or after deduction of certain fees as indicated on the interface. Actual net returns may differ materially from published estimates due to fee deductions, market conditions, and Fund Manager performance. The Company is not liable for any difference between published APY or yield estimates and your actual net returns after all applicable fees.
-6. MPC Wallet Custody and Signing Risk: Vault assets are held in Multi-Party Computation (“MPC”) wallets that require a threshold number of authorised signers to approve transactions. You acknowledge that:
+6. MPC Wallet Custody and Signing Risk: Vault assets are held in Multi-Party Computation (“MPC”) wallets that require a threshold number of authorized signers to approve transactions. You acknowledge that:
    * MPC technology, while designed to reduce single points of failure, is not immune to bugs, key share loss, collusion among signers, or failures in the MPC infrastructure provider.
    * The Company relies on third-party MPC infrastructure providers for wallet operations. Any failure, breach, or insolvency of such providers may delay or prevent access to Vault assets.
    * Signing operations follow predefined operational procedures and schedules. Transactions requiring MPC signing approval may be delayed outside of operational hours.
@@ -83,7 +83,7 @@ This Section applies to all smart-contract-based vault products offered through 
 3.  Restricted Persons and Prohibited Jurisdictions: You expressly represent and warrant that you are NOT:
 
     1. A citizen, resident, entity organized under, or geographically located in the United States of America, its territories, or possessions ("U.S. Person" as defined under Regulation S of the Securities Act of 1933), except where you are an accredited investor and Zoth has expressly permitted a specific Vault to be offered to you under Section 4.5. This exception never applies to zMAG7;
-    2. Located in, organized in, or resident of any jurisdiction subject to comprehensive economic or trade sanctions administered by the U.S. Department of the Treasury's Office of Foreign Assets Control (OFAC), the United Nations Security Council, the European Union, the United Kingdom HM Treasury, or the Government of India (including, but not limited to, Cuba, Iran, North Korea, Syria, and the Crimea, Donetsk, Luhansk and other Russian-occupied regions of Ukraine) (each a “Restricted Territory”);
+    2. Located in, organized in, or resident of any jurisdiction subject to comprehensive economic or trade sanctions administered by the U.S. Department of the Treasury's Office of Foreign Assets Control (OFAC), the United Nations Security Council, the European Union, the United Kingdom HM Treasury, or the Government of India (including, but not limited to, Cuba, Iran, North Korea, Syria, and the Crimea, Donetsk, Luhansk and other Russian-occupied regions of Ukraine) (each a “Restricted Territory”); Residents of Republic of Korea
     3. Listed on, or owned or controlled by a person listed on, the Specially Designated Nationals and Blocked Persons List (SDN List), Consolidated Sanctions List, or any comparable global AML/CFT restricted list (each a “Sanctioned Person”);
     4. Using any virtual private network (VPN), proxy server, IP spoofing tool, or other technical circumvention mechanism to disguise or falsify your true geographic location to bypass geofencing or geographical access restrictions implemented by Zoth.
 
@@ -109,10 +109,10 @@ This Section applies to all smart-contract-based vault products offered through 
 
 1. By utilizing the Interface or interacting with any zVault or zToken, you acknowledge, understand, and voluntarily assume the extensive risks inherent in emerging blockchain technologies, including but not limited to:
 2. Smart Contract Vulnerabilities: Smart contracts are code deployed to public blockchains. Despite audits, smart contracts may contain undiscovered bugs, security vulnerabilities, logic errors, or exploits that could lead to complete loss of cryptographic assets.
-3. Oracle Latency and Feed Failure: zVaults rely on third-party decentralized oracles, attestors or authorised administrators for pricing, NAV and data feeds. Oracles may suffer delays, inaccuracies, interruptions, or manipulation, which may result in erroneous tracking, liquidation triggers, or computational errors.
+3. Oracle Latency and Feed Failure: zVaults rely on third-party decentralized oracles, attestors or authorized administrators for pricing, NAV and data feeds. Oracles may suffer delays, inaccuracies, interruptions, or manipulation, which may result in erroneous tracking, liquidation triggers, or computational errors.
 4. Blockchain Settlement and Network Congestion: Transactions on public networks (e.g., Ethereum, Base, Polygon, Arbitrum) require network gas fees. Zoth has no control over gas prices, network congestion, delayed validation, chain reorganizations, forks, or miner/validator extractable value (MEV).
 5. Synthetic Slippage and Liquidity Risk: zTokens may trade at a deviation from NAV, and zMAG7 may deviate from the secondary market valuation of referenced traditional assets, due to protocol imbalances, liquidity pool depth, or market volatility. Zoth guarantees neither price parity nor secondary market liquidity.
-6. Blockchain Forks and Network Events: Blockchain networks may experience forks, reorganisations, congestion, validator failures, attacks or other network-level events that may affect the functionality, availability, pricing or transferability of any zToken.
+6. Blockchain Forks and Network Events: Blockchain networks may experience forks, reorganizations, congestion, validator failures, attacks or other network-level events that may affect the functionality, availability, pricing or transferability of any zToken.
 7. Third-Party Infrastructure: The Platform may depend on third-party infrastructure, including blockchain networks, oracle providers, RPC providers, wallet providers, APIs, custodians, Fund Managers, MPC infrastructure providers, exchanges and other technology providers. Zoth does not control such third-party systems and does not guarantee their availability, security, accuracy or continued operation.
 8. Regulatory Risk: Changes in Applicable Laws, regulatory interpretations, governmental actions or enforcement measures, including under United States securities laws, may restrict, suspend or prevent access to any zVault or the Platform in certain jurisdictions.
 9. Vault Risks: You also accept the Fund Manager, NAV and pricing, redemption, fee, MPC custody, upgradeability and insurance risks described in Section 3.
@@ -134,9 +134,9 @@ This Section applies to all smart-contract-based vault products offered through 
 6. Using the Platform to circumvent geographical, technical, compliance, securities, AML/CFT or sanctions controls;
 7. Providing false, misleading, incomplete or fraudulent information to Zoth;
 8. Impersonating any person or entity or misrepresenting your identity, affiliation or authority;
-9. Attempting to gain unauthorised access to the Platform, Interface, APIs, smart contracts, servers or connected systems;
+9. Attempting to gain unauthorized access to the Platform, Interface, APIs, smart contracts, servers or connected systems;
 10. Introducing malware, viruses, malicious code or other harmful material into the Platform or connected systems;
-11. Using automated means to access, monitor, extract or scrape Platform content except as expressly authorised by Zoth;
+11. Using automated means to access, monitor, extract or scrape Platform content except as expressly authorized by Zoth;
 12. Using the Platform for money laundering, terrorist financing, sanctions evasion, fraud or other unlawful purposes;
 13. Offering, selling or transferring any zToken in the United States or to a U.S. Person in violation of Section 4.5.
 
@@ -144,8 +144,8 @@ This Section applies to all smart-contract-based vault products offered through 
 
 1. All intellectual property rights, titles, and interests in and to the Platform, including proprietary software, front-end visual designs, logos, trademarks, text, graphics, data compilations, and interface code (excluding open-source protocol components published under standard permissive licenses) belong exclusively to Zoth and its licensors.
 2. Subject to your continuous compliance with these Terms, Zoth grants you a limited, non-exclusive, non-transferable, revocable license to access and interact with the Interface strictly for personal, non-commercial use.
-3. Except for the limited licence expressly granted under these Terms, no right, title or interest in or to the Platform, Interface, software, technology, documentation, trademarks, data, content or other intellectual property of Zoth or its licensors is granted or transferred to you.
-4. Certain components of the Platform may be subject to third-party or open-source licences. To the extent applicable, such components shall remain subject to their respective licence terms.
+3. Except for the limited license expressly granted under these Terms, no right, title or interest in or to the Platform, Interface, software, technology, documentation, trademarks, data, content or other intellectual property of Zoth or its licensors is granted or transferred to you.
+4. Certain components of the Platform may be subject to third-party or open-source licenses. To the extent applicable, such components shall remain subject to their respective license terms.
 
 ### 11. PRIVACY <a href="#id-11-privacy" id="id-11-privacy"></a>
 
@@ -155,8 +155,8 @@ This Section applies to all smart-contract-based vault products offered through 
 ### 12. USER SECURITY <a href="#id-12-user-security" id="id-12-user-security"></a>
 
 1. You are solely responsible for maintaining the confidentiality and security of your wallet credentials, private keys, seed phrases, passwords and other authentication information.
-2. You are responsible for all transactions initiated, authorised or confirmed through your wallet, including all deposits into and redemptions from any Vault.
-3. You shall promptly notify Zoth at contactus@zoth.io if you become aware of any unauthorised access to your wallet or any security incident affecting your use of the Platform.
+2. You are responsible for all transactions initiated, authorized or confirmed through your wallet, including all deposits into and redemptions from any Vault.
+3. You shall promptly notify Zoth at contactus@zoth.io if you become aware of any unauthorized access to your wallet or any security incident affecting your use of the Platform.
 4. Zoth shall have no obligation or ability to recover lost private keys, reverse blockchain transactions or restore access to compromised wallets.
 
 ### 13. DISCLAIMER <a href="#id-13-disclaimer" id="id-13-disclaimer"></a>
@@ -179,10 +179,10 @@ This Section applies to all smart-contract-based vault products offered through 
    (c) your breach of any representation, warranty or covenant;\
    (d) your violation of Applicable Laws;\
    (e) any infringement or violation of any third-party right;\
-   (f) any fraudulent, unlawful or unauthorised activity originating from your wallet;\
+   (f) any fraudulent, unlawful or unauthorized activity originating from your wallet;\
    (g) any act or omission by any person accessing the Platform through your wallet, account or credentials; or\
    (h) any offer, sale or transfer of a zToken by you or through your wallet in violation of Section 4.5.
-2. Zoth may, at its option and at your cost, assume exclusive control of the defence and settlement of any claim subject to indemnification. You shall fully cooperate with Zoth in such defence and shall not settle any such claim without Zoth’s prior written consent.
+2. Zoth may, at its option and at your cost, assume exclusive control of the defense and settlement of any claim subject to indemnification. You shall fully cooperate with Zoth in such defense and shall not settle any such claim without Zoth’s prior written consent.
 
 ### 16. ENFORCEMENT <a href="#id-16-enforcement" id="id-16-enforcement"></a>
 
@@ -211,7 +211,7 @@ Zoth may investigate any suspected breach of these Terms and may take such actio
 ### 19. GEOGRAPHIC LIMITATIONS <a href="#id-19-geographic-limitations" id="id-19-geographic-limitations"></a>
 
 1. Access to the Platform may be unlawful or restricted in certain jurisdictions. You are solely responsible for ensuring that your access to and use of the Platform complies with Applicable Laws in the jurisdiction from which you access the Platform.
-2. You confirm that you are not located in, organised in, resident in or acting on behalf of a person located in a Restricted Territory, are not a U.S. Person except as permitted under Section 4.5, and are not otherwise prohibited from accessing the Platform under Applicable Laws.
+2. You confirm that you are not located in, organized in, resident in or acting on behalf of a person located in a Restricted Territory, are not a U.S. Person except as permitted under Section 4.5, and are not otherwise prohibited from accessing the Platform under Applicable Laws.
 
 ### 20. DISPUTE RESOLUTION <a href="#id-20-dispute-resolution" id="id-20-dispute-resolution"></a>
 
@@ -240,7 +240,7 @@ Zoth shall not be responsible or liable for any failure, interruption or delay i
 
 ### 24. ASSIGNMENT <a href="#id-24-assignment" id="id-24-assignment"></a>
 
-You may not assign, transfer, novate or delegate any of your rights or obligations under these Terms, whether by operation of law or otherwise, without Zoth's prior written consent. Any purported assignment in violation of this clause shall be void. Zoth may assign, transfer or novate these Terms, in whole or in part, to any affiliate or in connection with any merger, reorganisation, restructuring, change of control or sale of all or substantially all of its business or assets, without your consent.
+You may not assign, transfer, novate or delegate any of your rights or obligations under these Terms, whether by operation of law or otherwise, without Zoth's prior written consent. Any purported assignment in violation of this clause shall be void. Zoth may assign, transfer or novate these Terms, in whole or in part, to any affiliate or in connection with any merger, reorganization, restructuring, change of control or sale of all or substantially all of its business or assets, without your consent.
 
 ### 25. NOTICES <a href="#id-25-notices" id="id-25-notices"></a>
 

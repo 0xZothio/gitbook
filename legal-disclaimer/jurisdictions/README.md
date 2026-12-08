@@ -1,8 +1,8 @@
 # Jurisdictions
 
-## Zoth - Available Jurisdictions
+### Zoth - Available Jurisdictions
 
-#### Is Zoth available everywhere?
+**Is Zoth available everywhere?**
 
 No, Zoth is not available to:
 
@@ -37,7 +37,6 @@ The following are considered restricted jurisdictions:
 * Myanmar
 * Nicaragua
 * North Korea
-* Republic of Korea
 * Northern Cyprus
 * Russia
 * Somalia
@@ -55,5 +54,4 @@ The following are considered restricted jurisdictions for zVaults:
 
 * United States
 * United Kingdom
-* Republic of Korea – zVaults (including zMAG7)\
-  zVaults, including zMAG7, are not offered, marketed, or solicited to residents of the Republic of Korea.
+* Republic of Korea – zVaults (including zMAG7), are not offered, marketed, or solicited to residents of the Republic of Korea.

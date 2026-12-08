@@ -23,7 +23,7 @@
 
 ## zPayments
 
-* [What is zPayments?](zpayments/what-is-zpayments.md)
+* [What are zPayments?](zpayments/what-are-zpayments.md)
 * [Supported Payouts](zpayments/supported-payouts.md)
 * [Compliance in zPayments](zpayments/compliance-in-zpayments.md)
 * [Security of zPayments](zpayments/security-of-zpayments.md)
@@ -77,8 +77,7 @@
 ## ZOTH Token
 
 * [Tokenomics](zoth-token/tokenomics.md)
-* [User Responsibilities And Risk Disclosure](zoth-token/user-responsibilities-and-risk-disclosure.md)
-* [Governance](zoth-token/governance.md)
+* [User Responsibilities and Risk Disclosure](zoth-token/user-responsibilities-and-risk-disclosure.md)
 
 ## Roadmap&#x20;
 

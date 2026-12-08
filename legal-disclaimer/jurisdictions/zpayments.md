@@ -6,7 +6,7 @@ Zoth Payments Limited is registered with FINTRAC as a money services business.
 
 Zoth Payments Limited does not onboard clients from, and does not process transactions originating from or bound for, the following jurisdictions:
 
-* Democratic People's Republic of Korea (DPRK)
+* North Korea
 * Iran
 * Myanmar
 * Russia
@@ -14,8 +14,7 @@ Zoth Payments Limited does not onboard clients from, and does not process transa
 This section also includes any jurisdiction subject to comprehensive sanctions under measures administered by the Government of Canada, the Office of Foreign Assets Control, the United Nations, the European Union, or HM Treasury, as those measures are amended from time to time.
 
 **Republic of Korea**\
-\
-Zoth Payments Limited does not onboard, market to or solicit residents of the Republic of Korea. Where a sender outside Korea pays a beneficiary in the Republic of Korea, the KRW payout is made by \[partner name], licensed in Korea. Zoth Payments Limited does not pay out or hold KRW and has no customer relationship with the beneficiary.
+Zoth Payments Limited does not onboard, market to or solicit residents of the Republic of Korea. Where a sender outside Korea pays a beneficiary in the Republic of Korea, the KRW payout is made by SentBe, licensed in Korea. Zoth Payments Limited does not pay out or hold KRW and has no customer relationship with the beneficiary.
 
 ### Enhanced Due Diligence Jurisdictions (FATF Jurisdictions under Increased Monitoring)
 
@@ -65,18 +64,18 @@ Supported subject to standard know your business verification and ongoing monito
 
 Zoth Payments Limited does not onboard clients engaged in, or process transactions connected to, the following:
 
-* Arms, ammunition, explosives, and defence manufacturing or distribution
+* Arms, ammunition, explosives, and defense manufacturing or distribution
 * Unlicensed or unregulated money service businesses, money transmission, and digital asset exchange
-* Cryptocurrency mixing, tumbling, and anonymising services
-* Unlicensed or unauthorised gambling, gaming, lotteries, and betting
+* Cryptocurrency mixing, tumbling, and anonymizing services
+* Unlicensed or unauthorized gambling, gaming, lotteries, and betting
 * Adult industry products and services
 * Illegal drugs, controlled substances, and drug paraphernalia
 * Counterfeit goods and infringement of intellectual property rights
 * Multi level marketing, pyramid schemes, and predatory lending or investment schemes
 * Shell corporations without a physical address or demonstrable business purpose
 * Human trafficking, modern slavery, trafficking of wildlife or cultural artefacts, and environmental crime
-* Hate groups and organisations promoting violence
-* Any licensed activity carried out without the required licence
+* Hate groups and organizations promoting violence
+* Any licensed activity carried out without the required license
 
 This list is representative and not exhaustive. Additional activities may be declined at the discretion of Zoth Payments Limited.
 

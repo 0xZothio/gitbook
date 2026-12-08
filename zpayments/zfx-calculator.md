@@ -149,7 +149,7 @@ No. The widget can be embedded with a simple iframe and does not require an API 
 
 No. The calculator shows the payout amount and lets the user initiate a payout request. The zPayments team confirms the route, quote, compliance requirements, and settlement details before execution.
 
-#### Which send currency does the calculator support?
+#### **Which currency does the calculator support?**
 
 The calculator currently uses USDC as the send currency.
 
