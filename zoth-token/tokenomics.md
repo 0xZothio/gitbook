@@ -53,7 +53,7 @@ Scope: sZOTH holders will vote on product features and roadmap. The Foundation r
 
 &#x20;Mechanics: "Voting power equals sZOTH held at the snapshot. Delegation is not allowed. Quorum is 20% of circulating total sZOTH. A proposal passes with 51% of votes cast.
 
-Timeline: "Governance is planned to launch in June  2027. Until then, decisions are made by Metaco Intelligence Foundation (Token issuing entity).\
+Timeline: "Governance is planned to launch in June 2027 to January 2028. Until then, decisions are made by Metaco Intelligence Foundation (Token issuing entity).\
 \
 **Risk Factors and Legal Disclaimer**
 
