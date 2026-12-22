@@ -77,6 +77,7 @@
 ## ZOTH Token
 
 * [Tokenomics](zoth-token/tokenomics.md)
+* [Governance](zoth-token/governance.md)
 * [User Responsibilities and Risk Disclosure](zoth-token/user-responsibilities-and-risk-disclosure.md)
 
 ## Roadmap&#x20;
