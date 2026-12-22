@@ -4,7 +4,7 @@ For information purposes only. Not an offer to sell or a solicitation to buy any
 
 **Executive Summary**
 
-ZOTH is the governance and utility token of the Zoth protocol. It is used to vote on protocol proposals, to stake for fee discounts and service tiers, and to pay protocol fees and zAI usage credits. ZOTH confers no right to protocol revenue, profits, buybacks or distributions.
+ZOTH is the governance and utility token of the Zoth protocol. It is used to vote on protocol proposals, to stake for fee discounts and service tiers, and to pay protocol fees and zAI usage credits. ZOTH confers no right to protocol revenue, profits, or distributions.
 
 Supply is capped at the 1,000,000,000 Zoth token minted at genesis The ZOTH contract is non-upgradeable and has no mint, pause, blacklist or owner functions. ZOTH and the sZOTH staking contract were audited by Sherlock([Audit Report](https://sherlock-files.ams3.digitaloceanspaces.com/reports/2026.10.12%20-%20Final%20-%20Zoth%20Collaborative%20Audit%20Report%201791813363.pdf))
 
@@ -14,7 +14,7 @@ Staking ZOTH mints sZOTH, a non-transferable receipt redeemable 1:1 for the ZOTH
 
 **Token Overview**
 
-ZOTH is an ERC-20 token on Ethereum. Total supply is fixed at 1,000,000,000 tokens, minted once at genesis. Staking ZOTH mints non-transferable sZOTH, representing ZOTH held in the staking contract. sZOTH does not accrue buybacks, fees, or revenue. sZOTH balance sets the Zoth Club membership tier and measures voting power.
+ZOTH is an ERC-20 token on Ethereum. Total supply is fixed at 1,000,000,000 tokens, minted once at genesis. Staking ZOTH mints non-transferable sZOTH, representing ZOTH held in the staking contract. sZOTH does not accrue, fees, or revenue. sZOTH balance sets the Zoth Club membership tier and measures voting power.
 
 **Distribution and Vesting**
 
@@ -43,10 +43,7 @@ Staked Zoth token sets the economics at every layer of the Zoth stack. Benefits 
 | Fee payment in Zoth token | Settlement, mint, and redemption fees are payable in ZOTH at a discount and are sent to the protocol treasury.       | <p></p><p>Fees paid in ZOTH are discounted and sent to the protocol treasury.</p> |
 | Agentic spend metering    | zAI transaction and API limits scale with sZOTH held. Zoth token is consumed as credits.                             | Meters zAI usage.                                                                 |
 
-sZOTH is non-transferable and represents ZOTH held in the staking contract. Unstaking carries a 2% withdrawal fee, sent to the protocol treasury, with no cooldown.
-
-**Buyback Policy**\
-ZOTH confers no right to protocol revenue, profits, buybacks or distributions.\
+sZOTH is non-transferable and represents ZOTH held in the staking contract. Unstaking carries a 2% withdrawal fee, sent to the protocol treasury, with no cooldown.\
 \
 **Governance**\
 Scope: sZOTH holders will vote on product features and roadmap. The Foundation retains contract upgrades, emergency actions, licensing, treasury and all business and financial decisions
