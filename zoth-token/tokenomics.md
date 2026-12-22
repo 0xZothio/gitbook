@@ -60,5 +60,5 @@ This document is for information purposes only. It is not an offer to sell, or a
 * **Regulatory risk**. Token treatment varies by jurisdiction and may change. Regulatory action could affect the token, its utility, or its availability.
 * **Market risk**. Token price is volatile and liquidity is not assured.
 * **Technical risk**. Smart-contract, custody, and integration failures could result in loss.
-* **Execution risk**. Products, revenue, and the buyback may not materialize as modeled.
+* **Execution risk**. Products, revenue, may not materialize as modeled.
 * **Governance risk**. The decentralization schedule is indicative and Foundation-controlled. Voting is not final parameters
